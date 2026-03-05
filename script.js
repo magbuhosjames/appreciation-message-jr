@@ -183,18 +183,18 @@ if(frameNumber < 250){
         opacity = opacity + 0.01;
     }
     
-    if(frameNumber >= 2750 && frameNumber < 99999){
-        context.fillStyle = `rgba(140, 20, 252, ${secondOpacity})`;
+    // if(frameNumber >= 2750 && frameNumber < 99999){
+    //     context.fillStyle = `rgba(140, 20, 252, ${secondOpacity})`;
 
 
-        if (window.innerWidth < 600) {
-            drawTextWithLineBreaks(["don't change a thing huh"], canvas.width / 2, (canvas.height/2 + 60), fontSize, lineHeight);
-        } else {
-            context.fillText("don't change a thing huh", canvas.width/2, (canvas.height/2 + 50));
-        }
+    //     if (window.innerWidth < 600) {
+    //         drawTextWithLineBreaks(["don't change a thing huh"], canvas.width / 2, (canvas.height/2 + 60), fontSize, lineHeight);
+    //     } else {
+    //         context.fillText("don't change a thing huh", canvas.width/2, (canvas.height/2 + 50));
+    //     }
 
-        secondOpacity = secondOpacity + 0.01;
-    }
+    //     secondOpacity = secondOpacity + 0.01;
+    // }
 
     if(frameNumber >= 3000 && frameNumber < 99999){
         context.fillStyle = `rgba(140, 20, 252, ${thirdOpacity})`;
